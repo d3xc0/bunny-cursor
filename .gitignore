@@ -1,0 +1,5 @@
+bin/
+obj/
+sheet.png
+icon.png
+__pycache__/
